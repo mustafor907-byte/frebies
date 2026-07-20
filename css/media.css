@@ -1,0 +1,340 @@
+@media (max-width: 1000px) {
+    .pricing-grid {
+        flex-direction: column;
+        align-items: center;
+      
+    }
+}
+
+@media (max-width: 1000px) {
+    .price-card {
+        width: 100%;
+        max-width: 340px;
+    }
+}
+
+@media (max-width: 1080px) {
+    .testimonial-card {
+        max-width: 460px;
+    }
+}
+
+
+
+
+@media (max-width:464px) {
+    .trusted-box {
+    
+    }
+}
+
+@media (max-width: 400px) {
+    .ferex {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 400px) {
+    .yuri {
+        right: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .icons {
+        margin-top: 60px;
+        justify-content: center;
+        gap: 30px 40px;
+    }
+
+    .icons img {
+        max-width: 90px;
+        max-height: 30px;
+    }
+}
+
+@media (max-width: 400px) {
+    .roi {
+        width: 100%;
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 400px) {
+    .heyt {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    .testimonial-card {
+        padding: 20px;
+    }
+
+    .testimonial-section h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 400px) {
+    .rty {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px) {
+    .try {
+        left: 0;
+        text-align: left;
+        display: inline-block;
+    }
+}
+
+@media (max-width: 400px) {
+    .rtx h3,
+    .rtx p {
+        width: 100%;
+        font-size: 26px;
+        line-height: 36px;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 992px) {
+    header .nav-ul {
+        display: none;
+    }
+}
+
+@media (max-width: 992px) {
+    header .home-btn {
+        display: none;
+    }
+}
+
+@media (max-width: 992px) {
+    header .allup {
+        display: none;
+    }
+}
+
+@media (max-width: 992px) {
+    header .btn2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        background: #F53838;
+        border: none;
+        border-radius: 50%;
+     
+        box-shadow: 0 4px 10px rgba(245, 56, 56, 0.35);
+       
+}
+}
+
+
+
+
+
+
+@media (max-width: 400px) {
+    .flex {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px) {
+    .flex img {
+        max-width: 260px;
+        margin: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .h2 {
+        width: 100%;
+        font-size: 32px;
+        line-height: 42px;
+    }
+}
+
+@media (max-width: 400px) {
+    .spantext {
+        font-size: 32px;
+        line-height: 42px;
+    }
+}
+
+@media (max-width: 400px) {
+    .trusted-box {
+    
+        gap: 25px;
+   
+    }
+}
+
+@media (max-width: 400px) {
+    .trusted-item {
+      
+    }
+}
+
+@media (max-width: 992px) {
+    .trusted-box {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    .trusted-item {
+        padding-left: 30px;
+     
+        border-right: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .footer-brend {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .footer-ustun {
+        flex: 1 1 45%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .footer-panjara {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-ustun {
+        flex: 1 1 100%;
+    }
+
+    .footer-logotip {
+        justify-content: center;
+    }
+
+    .footer-tarmoqlar {
+        justify-content: center;
+    }
+
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .nav-list {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .flex {
+        margin-top: 50px;
+        gap: 30px;
+    }
+
+    .xarid {
+        width: 100%;
+        max-width: 260px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .trusted-item {
+        padding: 0;
+        width: 100%;
+        justify-content: center;
+        border-right: none;
+    }
+
+    .trusted-item h3 {
+        font-size: 18px;
+    }
+
+    .rty {
+        font-size: 15px;
+        line-height: 26px;
+    }
+
+    .pricing-section {
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+
+    .pricing-grid {
+        margin-top: 30px;
+        gap: 20px;
+    }
+
+    .price-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 30px 20px;
+    }
+
+    .heading {
+        font-size: 26px;
+        line-height: 36px;
+    }
+
+    .paragrof {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .turay {
+        top: 40px;
+    }
+
+    .fight {
+        width: 100%;
+        height: auto;
+    }
+
+    .icons {
+        margin-top: 40px;
+        margin-bottom: 60px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .testimonial-section h2 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .testimonial-grid {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+        gap: 20px;
+    }
+
+    .testimonial-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .testimonial-rating {
+        margin-left: 0;
+    }
+
+    .texts {
+        width: 100%;
+        height: auto;
+        padding: 0 10px;
+    }
+}
